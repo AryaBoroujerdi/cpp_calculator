@@ -23,13 +23,13 @@ A simple command-line calculator written in C++.
 Compile the source file:
 
 ```bash
-g++ main.cpp -o calculator
+g++ main.cpp -o main.cpp
 ```
 
 Run the program:
 
 ```bash
-./calculator
+./main.cpp
 ```
 
 ## About
